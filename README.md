@@ -28,15 +28,13 @@ Share of test questions where the right page was in the top 5:
 
 | Method | All banks | Bank selected |
 
-|---|---|---|
-
 | Fixed chunks | 12 of 21 | 18 of 21 |
 
 | Overlapping chunks | 13 of 21 | 17 of 21 |
 
 | Semantic chunks | 11 of 21 | 19 of 21 |
 
-| Overlapping + reranker | YOUR SCORE | YOUR SCORE |
+| Overlapping + reranker | 14 of 21 | 19 of 21 |
 
 
 
