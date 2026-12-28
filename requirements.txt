@@ -1,0 +1,8 @@
+pypdf
+fonttools
+requests
+chromadb
+tokenizers<1
+ollama
+streamlit
+flashrank
